@@ -1,0 +1,17 @@
+dubraiker
+com10-g01
+dom 06 dic 2026 20:44:33 -05
+sudo:x:27:dubraiker,atorres
+--- V5 ---
+User mruiz is not allowed to run sudo on com10-g01.
+--- V6 ---
+permitrootlogin no
+passwordauthentication yes
+--- V7 ---
+Last password change					: dic 07, 2026
+Password expires					: mar 07, 2027
+Password inactive					: never
+Account expires						: never
+Minimum number of days between password change		: 1
+Maximum number of days between password change		: 90
+Number of days of warning before password expires	: 7

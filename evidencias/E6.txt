@@ -1,0 +1,18 @@
+dubraiker
+com10-g01
+dom 06 dic 2026 20:46:25 -05
+=== SUPERVISION com10-g01 - dom 06 dic 2026 20:46:25 -05 ===
+[CPU y Carga]  01:46:25 up  1:40,  2 users,  load average: 0,02, 0,01, 0,00
+[Memoria RAM]
+               total        used        free      shared  buff/cache   available
+Mem:           1,9Gi       393Mi       935Mi       1,4Mi       832Mi       1,5Gi
+[Almacenamiento / y /srv]
+Filesystem                        Type  Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv ext4   26G  5,6G   19G  24% /
+[Servicios Criticos] ssh: active
+dic 07 00:06:30 daniel kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* vmwgfx seems to be running on an unsupported hypervisor.
+dic 07 00:06:30 daniel kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* This configuration is likely broken.
+dic 07 00:06:30 daniel kernel: vmwgfx 0000:00:02.0: [drm] *ERROR* Please switch to a supported graphics device to avoid problems.
+dic 07 00:06:41 daniel login[937]: PAM unable to dlopen(pam_lastlog.so): /usr/lib/security/pam_lastlog.so: cannot open shared object file: No such file or directory
+dic 07 00:06:41 daniel login[937]: PAM adding faulty module: pam_lastlog.so
+dic 07 00:35:22 daniel sudo[2507]: dubraiker : unknown user fgomez ; TTY=pts/0 ; PWD=/home/dubraiker ; USER=fgomez ;

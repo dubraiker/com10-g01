@@ -1,0 +1,33 @@
+dubraiker
+com10-g01
+dom 06 dic 2026 20:45:48 -05
+2. Archivos modificables por otros (o+w) en /srv/datos:
+1
+/srv/datos/docentes/hallazgo_tmp.txt
+3. Archivos sin propietario o grupo valido en /srv:
+0
+4. Cuentas con UID 0 distintas de root:
+0
+===== dom 06 dic 2026 20:45:21 -05 com10-g01 =====
+1. Archivos con permisos SUID en /usr y /srv:
+14
+/usr/lib/polkit-1/polkit-agent-helper-1
+/usr/lib/snapd/snap-confine
+/usr/lib/dbus-1.0/dbus-daemon-launch-helper
+/usr/lib/openssh/ssh-keysign
+/usr/bin/passwd
+/usr/bin/newgrp
+/usr/bin/chfn
+/usr/bin/fusermount3
+/usr/bin/sudo
+/usr/bin/chsh
+/usr/bin/gpasswd
+/usr/bin/umount
+/usr/bin/mount
+/usr/bin/su
+2. Archivos modificables por otros (o+w) en /srv/datos:
+0
+3. Archivos sin propietario o grupo valido en /srv:
+0
+4. Cuentas con UID 0 distintas de root:
+0

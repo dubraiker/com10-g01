@@ -1,0 +1,12 @@
+dubraiker
+com10-g01
+dom 06 dic 2026 20:41:13 -05
+admin_ti:x:1001:atorres
+docentes:x:1002:mruiz
+estudiantes:x:1003:jperez
+lectura_auditoria:x:1004:lauditor
+comunidad_iub:x:1005:atorres,mruiz,jperez,lauditor
+uid=1001(atorres) gid=1006(atorres) groups=1006(atorres),27(sudo),1001(admin_ti),1005(comunidad_iub)
+uid=1002(mruiz) gid=1007(mruiz) groups=1007(mruiz),1002(docentes),1005(comunidad_iub)
+uid=1003(jperez) gid=1008(jperez) groups=1008(jperez),1003(estudiantes),1005(comunidad_iub)
+uid=1004(lauditor) gid=1009(lauditor) groups=1009(lauditor),1004(lectura_auditoria),1005(comunidad_iub)

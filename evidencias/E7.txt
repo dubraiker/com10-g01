@@ -1,0 +1,25 @@
+dubraiker
+com10-g01
+dom 06 dic 2026 20:47:47 -05
+Respaldo completado: /srv/respaldo/datos_com10-g01_20261206_204747.tar.gz
+total 4,0K
+-rw-r--r-- 1 root root 848 dic  7 01:47 datos_com10-g01_20261206_204747.tar.gz
+--- diff -r (vacio = sin diferencias) ---
+--- getfacl restaurado ---
+# file: /tmp/restaurar/srv/datos/docentes
+# owner: root
+# group: docentes
+# flags: -s-
+user::rwx
+group::rwx
+group:docentes:rwx
+group:lectura_auditoria:r-x
+mask::rwx
+other::---
+default:user::rwx
+default:group::rwx
+default:group:docentes:rwx
+default:group:lectura_auditoria:r-x
+default:mask::rwx
+default:other::---
+

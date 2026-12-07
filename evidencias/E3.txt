@@ -1,0 +1,57 @@
+dubraiker
+com10-g01
+dom 06 dic 2026 20:57:16 -05
+drwxrwxrwt  2 root comunidad_iub 4096 dic  7 01:41 /srv/datos/comun
+drwxrws---+ 2 root docentes      4096 dic  7 01:45 /srv/datos/docentes
+drwxrws---+ 2 root estudiantes   4096 dic  7 01:30 /srv/datos/estudiantes
+# file: /srv/datos/docentes
+# owner: root
+# group: docentes
+# flags: -s-
+user::rwx
+group::rwx
+group:docentes:rwx
+group:lectura_auditoria:r-x
+mask::rwx
+other::---
+default:user::rwx
+default:group::rwx
+default:group:docentes:rwx
+default:group:lectura_auditoria:r-x
+default:mask::rwx
+default:other::---
+
+# file: /srv/datos/estudiantes
+# owner: root
+# group: estudiantes
+# flags: -s-
+user::rwx
+group::rwx
+group:estudiantes:rwx
+group:lectura_auditoria:r-x
+mask::rwx
+other::---
+default:user::rwx
+default:group::rwx
+default:group:estudiantes:rwx
+default:group:lectura_auditoria:r-x
+default:mask::rwx
+default:other::---
+
+# file: /srv/datos/comun
+# owner: root
+# group: comunidad_iub
+# flags: --t
+user::rwx
+group::rwx
+other::rwx
+
+--- V1 ---
+touch: cannot touch '/srv/datos/docentes/prueba.txt': Permission denied
+--- V2 ---
+-rw-rw----+ 1 mruiz docentes 5 dic  7 01:41 /srv/datos/docentes/informe.txt
+--- V3 ---
+dato
+bash: line 1: /srv/datos/docentes/informe.txt: Permission denied
+--- V4 ---
+rm: cannot remove '/srv/datos/comun/aviso.txt': Operation not permitted
